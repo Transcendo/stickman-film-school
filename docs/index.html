@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title data-zh="火柴人导演课：44 个手法，每个演两遍" data-en="Stickman Film School: 44 techniques, each acted out twice">火柴人导演课：44 个手法，每个演两遍</title>
+<meta name="description" content="导演、剪辑、自媒体，其实是一件事：导演观众的注意力。44 个手法，火柴人每个演两遍，不用它和用了它。Learn to direct, edit and get watched: 44 techniques, each acted out twice by a stickman.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="火柴人导演课 · Stickman Film School">
+<meta property="og:description" content="44 个手法，每个演两遍：不用它，和用了它。44 techniques, each acted out twice: without it, and with it.">
+<meta property="og:image" content="https://transcendo.github.io/stickman-film-school/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%232979ff' stroke-width='4.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+<section class="band" style="padding-top:22px"><div class="in">
+  <header>
+    <h1 data-zh="火柴人导演课" data-en="Stickman Film School">火柴人导演课</h1>
+    <p class="sub" data-zh="44 个手法，每个演两遍：不用它，和用了它。" data-en="44 techniques, each acted out twice: without it, and with it.">44 个手法，每个演两遍：不用它，和用了它。</p>
+    <nav><a href="takes.html" data-zh="拍八遍" data-en="Eight takes">拍八遍</a><a href="https://github.com/Transcendo/stickman-film-school">GitHub</a><button id="lang" data-zh="English" data-en="中文">English</button></nav>
+  </header>
+  <div class="path" id="path" role="group" data-zh-label="观众走到哪一步" data-en-label="Where the viewer is"></div>
+  <div class="desk">
+    <main>
+      <div class="stage"><canvas id="cv" role="img" data-zh-label="手法演示动画" data-en-label="Technique demo"></canvas><div class="cap" id="cap"></div></div>
+      <div class="bar">
+        <div class="seg" role="group" data-zh-label="看哪一遍" data-en-label="Which pass"><button data-m="auto" data-zh="轮流" data-en="Both">轮流</button><button data-m="off" data-zh="不用" data-en="Without">不用</button><button data-m="on" data-zh="用了" data-en="With">用了</button></div>
+        <button class="btn" id="play"></button>
+        <button class="btn" id="slow" aria-pressed="false" data-zh="慢放" data-en="Slow">慢放</button>
+        <button class="btn" id="back" data-zh="−1 帧" data-en="−1 frame">−1 帧</button>
+        <button class="btn" id="fwd" data-zh="+1 帧" data-en="+1 frame">+1 帧</button>
+        <button class="btn" id="snd" aria-pressed="false" hidden></button>
+        <input type="range" id="seek" min="0" max="1000" value="0" data-zh-label="进度" data-en-label="Progress">
+      </div>
+      <div class="info" aria-live="polite">
+        <div><h2 id="i-t"></h2><div class="step"><button class="btn" id="prev" data-zh="上一个" data-en="Previous">上一个</button><button class="btn main" id="next" data-zh="下一个" data-en="Next">下一个</button></div></div>
+        <dl>
+          <div><dd class="lead" id="i-what"></dd></div>
+          <div><dt data-zh="什么时候用" data-en="When to use it">什么时候用</dt><dd id="i-when"></dd></div>
+          <div><dt data-zh="容易犯的错" data-en="Easy to get wrong">容易犯的错</dt><dd id="i-miss"></dd></div>
+          <div><dt data-zh="练一下" data-en="Try it">练一下</dt><dd id="i-go"></dd></div>
+          <div id="i-seebox"><dt data-zh="去哪看它" data-en="Where to see it">去哪看它</dt><dd id="i-see"></dd></div>
+          <div class="say"><dt data-zh="直接拿去跟 AI 或剪辑师说" data-en="Say this to your AI or your editor">直接拿去跟 AI 或剪辑师说</dt><dd id="i-say"></dd><button id="copysay" data-zh="复制这句" data-en="Copy">复制这句</button></div>
+        </dl>
+      </div>
+    </main>
+    <nav class="rail" id="rail" data-zh-label="手法" data-en-label="Techniques"></nav>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="in feature">
+  <a href="takes.html" data-zh-label="看《同一场戏，拍八遍》" data-en-label="Watch One Scene, Eight Takes"><img src="img/hit.png" width="1280" height="720" alt=""></a>
+  <div>
+    <h2 data-zh="同一场戏，拍八遍" data-en="One scene, eight takes">同一场戏，拍八遍</h2>
+    <p class="sub" data-zh="十秒钟，他打倒一个六倍高的巨人。故事从头到尾没变，每一遍只加一样东西。" data-en="In ten seconds he takes down a giant six times his height. The story never changes. Each take adds one thing.">十秒钟，他打倒一个六倍高的巨人。故事从头到尾没变，每一遍只加一样东西。</p>
+    <a class="btn main" href="takes.html" data-zh="从第 1 遍看起" data-en="Start from take 1">从第 1 遍看起</a>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2 data-zh="说不出哪里不对，就从感觉找" data-en="Something feels off? Start from the feeling">说不出哪里不对，就从感觉找</h2>
+  <p class="sub" data-zh="点一个手法，会跳回上面的演示。" data-en="Pick a technique to jump back to its demo.">点一个手法，会跳回上面的演示。</p>
+  <div class="fix" id="fix"></div>
+</div></section>
+
+<section class="band alt"><div class="in two">
+  <div>
+    <h2 data-zh="把“感觉不对”说成能改的话" data-en="Turn &quot;it feels off&quot; into a note someone can use">把“感觉不对”说成能改的话</h2>
+    <p data-zh="时间点，哪里不对，用哪个手法改，改多少。" data-en="When, what is wrong, which technique fixes it, and by how much.">时间点，哪里不对，用哪个手法改，改多少。</p>
+    <ul>
+      <li><span class="no" data-zh="这里不够震撼" data-en="Make it more epic">这里不够震撼</span><br><span data-zh="2:52 爆开前加一秒静默，镜头从中景拉到远景，他缩到画面高度的十分之一。" data-en="At 2:52, add one second of silence before the burst. Pull from medium to wide until he is a tenth of the frame height.">2:52 爆开前加一秒静默，镜头从中景拉到远景，他缩到画面高度的十分之一。</span></li>
+      <li><span class="no" data-zh="动作有点怪" data-en="The movement looks weird">动作有点怪</span><br><span data-zh="0:14 他起跳太突然，加半秒预备，落地后头和手晚一点停。" data-en="At 0:14 the jump comes from nowhere. Add half a second of anticipation, and let the head and hands settle late.">0:14 他起跳太突然，加半秒预备，落地后头和手晚一点停。</span></li>
+      <li><span class="no" data-zh="太乱了" data-en="Too messy">太乱了</span><br><span data-zh="1:20 只留一个焦点，其他字压到两成亮度。" data-en="At 1:20, keep one focal point and dim everything else to 20%.">1:20 只留一个焦点，其他字压到两成亮度。</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2 data-zh="开拍前先填这六行" data-en="Six lines to fill in before you shoot">开拍前先填这六行</h2>
+    <pre id="brief"></pre>
+    <button class="btn" id="copybrief" data-zh="复制" data-en="Copy">复制</button>
+  </div>
+</div></section>
+
+<section class="band"><footer class="in">
+  <p><span data-zh="演示里的动作为了看清做了夸张。手法的定义参考：" data-en="Movements are exaggerated so you can see them. Definitions draw on:">演示里的动作为了看清做了夸张。手法的定义参考：</span>
+  <a href="https://www.studiobinder.com/blog/what-are-the-12-principles-of-animation/">12 Principles of Animation</a> · <a href="https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film">Camera movements</a> · <a href="https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html">Cuts in film</a> · <a href="https://vimeo.com/blog/post/j-cuts-l-cuts">J-cuts and L-cuts</a></p>
+  <p data-zh="提到的影片版权归各自作者，这里只写片名和位置，不放画面。代码 MIT，内容 CC BY-SA 4.0。" data-en="Films mentioned belong to their makers; we name them and never reproduce them. Code MIT, content CC BY-SA 4.0.">提到的影片版权归各自作者，这里只写片名和位置，不放画面。代码 MIT，内容 CC BY-SA 4.0。</p>
+</footer></section>
+
+<script src="figure.js"></script><script src="demos.js"></script><script src="demos-audience.js"></script><script src="lessons.js"></script><script src="app.js"></script>
+</body>
+</html>

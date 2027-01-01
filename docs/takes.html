@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title data-zh="同一场戏，拍八遍 · 火柴人导演课" data-en="One Scene, Eight Takes · Stickman Film School">同一场戏，拍八遍 · 火柴人导演课</title>
+<meta name="description" content="同一段十秒的打戏拍八遍，每一遍只加一样东西：缓动、预备、景别、反应镜头、运镜、冲击、静默。The same ten-second fight, shot eight times. Each take adds exactly one thing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="同一场戏，拍八遍 · One Scene, Eight Takes">
+<meta property="og:image" content="https://transcendo.github.io/stickman-film-school/img/hit.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%232979ff' stroke-width='4.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+<section class="band" style="padding-top:22px"><div class="in">
+  <header>
+    <h1 data-zh="同一场戏，拍八遍" data-en="One scene, eight takes">同一场戏，拍八遍</h1>
+    <p class="sub" data-zh="故事没变，每一遍只加一样东西。" data-en="The story never changes. Each take adds one thing.">故事没变，每一遍只加一样东西。</p>
+    <nav><a href="index.html" data-zh="44 个手法" data-en="44 techniques">44 个手法</a><a href="https://github.com/Transcendo/stickman-film-school">GitHub</a><button id="lang" data-zh="English" data-en="中文">English</button></nav>
+  </header>
+  <main class="fit">
+    <div class="stage"><canvas id="cv" role="img" data-zh-label="火柴人对巨人的十秒打戏" data-en-label="A ten-second fight between a stickman and a giant"></canvas><button class="big" id="big" data-zh-label="播放" data-en-label="Play"><i></i></button></div>
+    <div class="takes" id="takes" role="group" data-zh-label="选一遍" data-en-label="Choose a take"></div>
+    <div class="bar">
+      <button class="btn" id="play"></button>
+      <button class="btn" id="chain" aria-pressed="true" data-zh="连着看" data-en="Play through">连着看</button>
+      <button class="btn" id="snd"></button>
+      <input type="range" id="seek" min="0" max="1000" value="0" data-zh-label="进度" data-en-label="Progress">
+    </div>
+    <div class="now" aria-live="polite"><h2 id="n-t"></h2><p id="n-d"></p><a id="n-l" data-zh="去看这个手法单独演两遍" data-en="See this technique on its own">去看这个手法单独演两遍</a></div>
+  </main>
+</div></section>
+<section class="band alt"><footer class="in"><p data-zh="画面和声音都是代码当场算出来的，没有用任何外部素材。代码 MIT，内容 CC BY-SA 4.0。" data-en="Every picture and sound is computed in your browser. No outside assets. Code MIT, content CC BY-SA 4.0.">画面和声音都是代码当场算出来的，没有用任何外部素材。代码 MIT，内容 CC BY-SA 4.0。</p></footer></section>
+<script src="figure.js"></script><script src="demos.js"></script><script src="takes.js"></script><script src="takes-sound.js"></script><script src="takes-page.js"></script>
+</body>
+</html>
